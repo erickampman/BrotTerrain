@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E443F8E32F631637007668B2 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = E443F8E22F631637007668B2 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		E443F8BF2F620D98007668B2 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		E443F8AE2F620D98007668B2 /* BrotTerrain.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrotTerrain.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E443F8BE2F620D98007668B2 /* BrotTerrainTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BrotTerrainTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E443F8C82F620D98007668B2 /* BrotTerrainUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BrotTerrainUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E443F8E22F631637007668B2 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -88,6 +93,7 @@
 		E443F8A52F620D98007668B2 = {
 			isa = PBXGroup;
 			children = (
+				E443F8E22F631637007668B2 /* README.md */,
 				E443F8B02F620D98007668B2 /* BrotTerrain */,
 				E443F8C12F620D98007668B2 /* BrotTerrainTests */,
 				E443F8CB2F620D98007668B2 /* BrotTerrainUITests */,
@@ -225,6 +231,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E443F8E32F631637007668B2 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
